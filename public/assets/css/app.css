@@ -1,7 +1,10 @@
 :root {
     --light-blue: rgb(0, 170, 255);
-    --mid-blue: rgb(52, 89, 183);
-    --dark-blue: rgb(40, 40, 80);
+    --mid-blue: rgb(50, 90, 180);
+    --dark-blue: rgb(20, 30, 60);
+    --text-white: #ffffff;
+    --card-padding: 2rem;
+    --card-radius: 12px;
 }
 
 * {
@@ -11,11 +14,66 @@
 }
 
 body {
-    background: linear-gradient(135deg, var(--dark-blue), var(--mid-blue));
     min-height: 100vh;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background: linear-gradient(135deg, var(--dark-blue), var(--mid-blue));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.card {
+    background: rgba(30, 40, 70, 0.85);
+    backdrop-filter: blur(10px);
+    outline: 3px solid var(--mid-blue);
+    outline-offset: 4px;
+    border-radius: var(--card-radius);
+    box-shadow: 0 0 24px rgba(0,0,0,0.5);
+    padding: var(--card-padding);
+    width: 90%;
+    max-width: 600px;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 0 64px rgba(0,0,0,0.4);
+}
+
+.card img {
+    margin: 0 auto;
 }
 
 h1 {
+    color: var(--text-white);
+    text-align: center;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin-bottom: 1rem;
+}
 
+h2 {
+    color: var(--text-white);
+    font-size: clamp(1rem, 2.5vw, 1rem);
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .card {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+    h2 {
+        font-size: 0.95rem;
+    }
 }
