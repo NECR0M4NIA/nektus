@@ -1,0 +1,21 @@
+:root {
+    --light-blue: rgb(0, 170, 255);
+    --mid-blue: rgb(52, 89, 183);
+    --dark-blue: rgb(40, 40, 80);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(135deg, var(--dark-blue), var(--mid-blue));
+    min-height: 100vh;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+h1 {
+
+}
